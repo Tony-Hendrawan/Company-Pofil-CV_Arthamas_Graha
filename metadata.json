@@ -1,0 +1,6 @@
+{
+  "name": "CV. Arthamas Graha — Company Profile",
+  "description": "Profil perusahaan resmi CV. Arthamas Graha, kontraktor pembangunan, renovasi, desain arsitektur, dan konsultan perizinan PBG/SLF berbasis prinsip syari'ah di Jawa Tengah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
