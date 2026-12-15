@@ -16,7 +16,7 @@ export function HeroSection() {
             <a href={COMPANY_INFO.whatsappUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center rounded-full bg-[#3A75C4] px-5 text-white hover:bg-[#2E61A8] transition-colors">
               Konsultasi proyek
             </a>
-            <a href="#portofolio" className="inline-flex min-h-12 items-center gap-2 text-[#3A75C4] hover:text-[#2E61A8] underline underline-offset-4 transition-colors">
+            <a href="#portofolio" className="inline-flex min-h-12 items-center gap-2 rounded-full border border-slate-300 bg-white px-5 text-slate-800 hover:border-[#3A75C4] hover:text-[#3A75C4] transition-colors">
               Lihat portofolio <ArrowRight size={16} aria-hidden="true" />
             </a>
           </div>
