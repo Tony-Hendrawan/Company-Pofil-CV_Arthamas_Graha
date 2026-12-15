@@ -134,7 +134,12 @@ export const ContactAndFooter: React.FC = () => {
                   </a>
                 </li>
                 <li>
-                  <span className="inline-flex items-center gap-1.5">
+                  <a
+                    href={COMPANY_INFO.instagramUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 hover:text-white transition-colors"
+                  >
                     <svg
                       viewBox="0 0 24 24"
                       fill="none"
@@ -150,10 +155,15 @@ export const ContactAndFooter: React.FC = () => {
                       <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
                     </svg>
                     <span>{COMPANY_INFO.instagram}</span>
-                  </span>
+                  </a>
                 </li>
                 <li>
-                  <span className="inline-flex items-center gap-1.5">
+                  <a
+                    href={COMPANY_INFO.facebookUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 hover:text-white transition-colors"
+                  >
                     <svg
                       viewBox="0 0 24 24"
                       fill="currentColor"
@@ -163,7 +173,7 @@ export const ContactAndFooter: React.FC = () => {
                       <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.2 2.23.2v2.45h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.12 22 16.99 22 12Z" />
                     </svg>
                     <span>{COMPANY_INFO.facebook}</span>
-                  </span>
+                  </a>
                 </li>
               </ul>
             </div>

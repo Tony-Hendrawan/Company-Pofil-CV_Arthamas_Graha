@@ -95,7 +95,14 @@ export const VisionAndFleetSections: React.FC = () => {
               <span aria-hidden="true">·</span>
               <span>Berstandar Mutu Konstruksi</span>
               <span aria-hidden="true">·</span>
-              <span>Instagram: {COMPANY_INFO.instagram}</span>
+              <a
+                href={COMPANY_INFO.instagramUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="hover:text-white underline-offset-4 hover:underline transition-colors"
+              >
+                Instagram: {COMPANY_INFO.instagram}
+              </a>
             </div>
           </div>
         </div>

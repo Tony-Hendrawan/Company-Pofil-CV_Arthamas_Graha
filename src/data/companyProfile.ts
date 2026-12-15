@@ -53,8 +53,10 @@ export const COMPANY_INFO = {
   phoneDisplay: '0857-4109-6008',
   phoneRaw: '085741096008',
   whatsappUrl: 'https://wa.me/6285741096008',
-  instagram: '@cv_arthamasgrha',
+  instagram: '@cv_arthamasgraha',
+  instagramUrl: 'https://www.instagram.com/cv_arthamasgraha/',
   facebook: 'Arthamas Graha Property',
+  facebookUrl: 'https://web.facebook.com/muhghufron.property.1',
   serviceArea: 'Banyumas, Purbalingga, Banjarnegara, Cilacap, Bumiayu & Jawa Tengah',
   establishedYear: '2018',
 };

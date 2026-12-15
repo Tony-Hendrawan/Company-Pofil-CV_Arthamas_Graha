@@ -155,8 +155,7 @@ export const PortfolioAndTrackRecord: React.FC = () => {
                     <th className="py-3 pr-4">Nama Kegiatan</th>
                     <th className="py-3 pr-4">Bidang</th>
                     <th className="py-3 pr-4">Lokasi Pekerjaan</th>
-                    <th className="py-3 pr-4">Periode</th>
-                    <th className="py-3 text-right">Nilai Proyek</th>
+                    <th className="py-3 text-right">Periode</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-200/70 text-sm text-slate-700">
@@ -172,10 +171,7 @@ export const PortfolioAndTrackRecord: React.FC = () => {
                         {item.field}
                       </td>
                       <td className="py-3.5 pr-4 text-slate-600">{item.location}</td>
-                      <td className="py-3.5 pr-4 text-slate-600 tabular-nums">{item.period}</td>
-                      <td className="py-3.5 text-right font-bold text-[#3A75C4] tabular-nums whitespace-nowrap">
-                        {item.value}
-                      </td>
+                      <td className="py-3.5 text-right font-semibold text-slate-700 tabular-nums">{item.period}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -192,8 +188,7 @@ export const PortfolioAndTrackRecord: React.FC = () => {
                     <th className="py-3 pr-4">Bidang</th>
                     <th className="py-3 pr-4">Nama Kegiatan</th>
                     <th className="py-3 pr-4">Lokasi Pekerjaan</th>
-                    <th className="py-3 pr-4">Tahun</th>
-                    <th className="py-3 text-right">Keterangan</th>
+                    <th className="py-3 text-right">Tahun</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-200/70 text-sm text-slate-700">
@@ -207,10 +202,7 @@ export const PortfolioAndTrackRecord: React.FC = () => {
                       </td>
                       <td className="py-3.5 pr-4 text-slate-800">{item.activity}</td>
                       <td className="py-3.5 pr-4 text-slate-600">{item.location}</td>
-                      <td className="py-3.5 pr-4 text-slate-600 tabular-nums">{item.period}</td>
-                      <td className="py-3.5 text-right font-semibold text-[#3A75C4] tabular-nums whitespace-nowrap">
-                        {item.notes}
-                      </td>
+                      <td className="py-3.5 text-right font-semibold text-slate-700 tabular-nums">{item.period}</td>
                     </tr>
                   ))}
                 </tbody>

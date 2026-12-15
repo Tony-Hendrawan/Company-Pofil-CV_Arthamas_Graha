@@ -29,15 +29,15 @@
     gap: .6rem;
     min-height: 44px;
     padding: 0 1rem;
-    border: 1px solid #b9ceca;
+    border: 1px solid #cbd5e1;
     border-radius: 999px;
     background: transparent;
-    color: #203638;
+    color: #0f172a;
     font-size: .9rem;
     font-weight: 600;
   }
   .nav-trigger span { width: .45rem; height: .45rem; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
-  header:has(.site-nav:popover-open) { background: rgb(240 249 247 / 84%); backdrop-filter: blur(12px); }
+  header:has(.site-nav:popover-open) { background: rgb(238 244 252 / 90%); backdrop-filter: blur(12px); }
   header:has(.site-nav:popover-open) .nav-trigger span { transform: translateY(2px) rotate(225deg); }
   .site-nav[popover] {
     position: fixed;
@@ -48,17 +48,17 @@
     overflow-y: auto;
     overscroll-behavior: contain;
     padding: .5rem;
-    border: 1px solid rgb(82 117 110 / 25%);
+    border: 1px solid rgb(58 117 196 / 22%);
     border-radius: 1rem;
-    background: rgb(235 248 244 / 85%);
+    background: rgb(238 244 252 / 92%);
     backdrop-filter: blur(12px);
-    color: #203638;
-    box-shadow: 0 .5rem 1.5rem rgb(32 54 56 / 12%);
+    color: #0f172a;
+    box-shadow: 0 .5rem 1.5rem rgb(15 23 42 / 12%);
   }
   .site-nav[popover]:not(:popover-open) { display: none; }
   .site-nav:popover-open { display: grid; gap: 0; }
   .site-nav:popover-open a { min-height: 44px; padding-inline: 1rem; border-radius: .6rem; }
-  .site-nav:popover-open a:is(:hover, :focus-visible, :active) { background: rgb(160 209 197 / 45%); }
+  .site-nav:popover-open a:is(:hover, :focus-visible, :active) { background: rgb(225 236 250 / 75%); }
   @media (prefers-reduced-motion: no-preference) {
     .site-nav:popover-open { animation: menu-down 220ms ease-out; }
     @keyframes menu-down {
