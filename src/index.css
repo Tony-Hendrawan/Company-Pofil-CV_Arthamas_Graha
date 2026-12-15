@@ -15,3 +15,69 @@
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
+
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+.nav-trigger { display: none; }
+@media (width < 768px) {
+  .nav-trigger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .6rem;
+    min-height: 44px;
+    padding: 0 1rem;
+    border: 1px solid #b9ceca;
+    border-radius: 999px;
+    background: transparent;
+    color: #203638;
+    font-size: .9rem;
+    font-weight: 600;
+  }
+  .nav-trigger span { width: .45rem; height: .45rem; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
+  header:has(.site-nav:popover-open) { background: rgb(240 249 247 / 84%); backdrop-filter: blur(12px); }
+  header:has(.site-nav:popover-open) .nav-trigger span { transform: translateY(2px) rotate(225deg); }
+  .site-nav[popover] {
+    position: fixed;
+    inset: 4rem .75rem auto auto;
+    margin: 0;
+    width: min(22rem, calc(100% - 1.5rem));
+    max-height: calc(100dvh - 4.75rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: .5rem;
+    border: 1px solid rgb(82 117 110 / 25%);
+    border-radius: 1rem;
+    background: rgb(235 248 244 / 85%);
+    backdrop-filter: blur(12px);
+    color: #203638;
+    box-shadow: 0 .5rem 1.5rem rgb(32 54 56 / 12%);
+  }
+  .site-nav[popover]:not(:popover-open) { display: none; }
+  .site-nav:popover-open { display: grid; gap: 0; }
+  .site-nav:popover-open a { min-height: 44px; padding-inline: 1rem; border-radius: .6rem; }
+  .site-nav:popover-open a:is(:hover, :focus-visible, :active) { background: rgb(160 209 197 / 45%); }
+  @media (prefers-reduced-motion: no-preference) {
+    .site-nav:popover-open { animation: menu-down 220ms ease-out; }
+    @keyframes menu-down {
+      from { opacity: 0; transform: translateY(-.6rem); clip-path: inset(0 0 65% round 1rem); }
+      to { opacity: 1; transform: none; clip-path: inset(0 round 1rem); }
+    }
+  }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  [data-reveal="visible"]:not(:focus-within) {
+    animation: section-enter 680ms cubic-bezier(.2,.65,.25,1);
+  }
+  [data-reveal="outside"]:not(:focus-within) {
+    opacity: 0;
+    transition: opacity 200ms ease-out;
+  }
+  @keyframes section-enter {
+    from { opacity: 0; translate: 0 30px; }
+    to { opacity: 1; translate: none; }
+  }
+}

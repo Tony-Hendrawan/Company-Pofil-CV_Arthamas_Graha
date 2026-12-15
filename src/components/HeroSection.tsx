@@ -1,101 +1,34 @@
-import React, { useState } from 'react';
-import { ArrowRight, Building2 } from 'lucide-react';
-import { COMPANY_INFO, HERO_STATS } from '../data/companyProfile';
+import { ArrowRight } from 'lucide-react';
+import { COMPANY_INFO } from '../data/companyProfile';
 
-export const HeroSection: React.FC = () => {
-  const [imgError, setImgError] = useState(false);
-
+export function HeroSection() {
   return (
-    <section id="beranda" className="px-2 sm:px-4 md:px-6 pt-2 pb-10">
-      {/* Bold Blue Outer Frame matching Image 1's iconic framed hero */}
-      <div className="max-w-[1360px] mx-auto bg-[#3A75C4] p-3 sm:p-4 md:p-5 rounded-[24px] md:rounded-[32px]">
-        <div className="bg-white rounded-[18px] md:rounded-[24px] px-6 py-10 sm:px-10 md:px-14 md:py-14">
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            {/* Left Copy Column */}
-            <div className="lg:col-span-6">
-              <h1 className="text-[clamp(2.25rem,4.1vw,3.75rem)] font-extrabold tracking-tight leading-[1.06] text-slate-900">
-                Bangun Hunian Impian Anda
-              </h1>
-
-              <p className="mt-5 text-base md:text-lg text-slate-600 leading-relaxed max-w-xl">
-                Kontraktor perdagangan dan jasa untuk pembangunan rumah, renovasi, desain arsitektur, serta konsultan perijinan PBG/SLF berbasis prinsip syari’ah di Jawa Tengah.
-              </p>
-
-              <div className="mt-8 flex flex-wrap items-center gap-3.5">
-                <a
-                  href={COMPANY_INFO.whatsappUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2.5 rounded-lg bg-[#3A75C4] hover:bg-[#2E61A8] px-6 py-3.5 text-sm font-semibold text-white transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3A75C4] focus-visible:ring-offset-2"
-                >
-                  <span>Konsultasi Proyek</span>
-                  <ArrowRight className="w-4 h-4" />
-                </a>
-
-                <a
-                  href="#portofolio"
-                  className="inline-flex items-center justify-center rounded-lg border border-slate-300 hover:border-[#3A75C4] px-6 py-3.5 text-sm font-semibold text-slate-800 hover:text-[#3A75C4] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3A75C4] focus-visible:ring-offset-2"
-                >
-                  Lihat Portofolio
-                </a>
-              </div>
-
-              {/* Hero Metrics Row */}
-              <div className="mt-10 pt-8 border-t border-slate-100 grid grid-cols-3 gap-4 sm:gap-8 max-w-lg">
-                {HERO_STATS.map((stat) => (
-                  <div key={stat.label}>
-                    <div className="text-2xl sm:text-3xl font-extrabold text-slate-900 tabular-nums tracking-tight">
-                      {stat.value}
-                    </div>
-                    <div className="mt-1 text-[11px] sm:text-xs font-semibold tracking-wide text-slate-500 uppercase">
-                      {stat.label}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Right Visual Column with Ice-Blue Geometric Backdrop */}
-            <div className="lg:col-span-6 relative flex items-center justify-center">
-              {/* Stacked Ice-Blue rounded backing blocks echoing Image 1's geometric backdrop */}
-              <div
-                aria-hidden="true"
-                className="hidden sm:block absolute -top-5 -right-3 w-[82%] h-[42%] rounded-2xl bg-[#EEF4FC] z-0"
-              />
-              <div
-                aria-hidden="true"
-                className="hidden sm:block absolute bottom-4 -right-3 w-[74%] h-[40%] rounded-2xl bg-[#E1ECFA]/80 z-0"
-              />
-
-              <div className="relative z-10 w-full">
-                {!imgError ? (
-                  <div className="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-slate-100 aspect-[16/10]">
-                    <img
-                      src="/assets/pdf/img_97_1280x720.jpg"
-                      alt="Desain Arsitektur Kos-Kosan 2 Lantai G Residence oleh CV. Arthamas Graha"
-                      className="w-full h-full object-cover"
-                      referrerPolicy="no-referrer"
-                      onError={() => setImgError(true)}
-                    />
-                  </div>
-                ) : (
-                  <div className="rounded-2xl border border-slate-200 bg-gradient-to-br from-blue-50 to-slate-100 aspect-[16/10] flex flex-col items-center justify-center p-6 text-center">
-                    <Building2 className="w-10 h-10 text-[#3A75C4] mb-3" />
-                    <p className="text-sm font-semibold text-slate-800">
-                      Desain & Konstruksi CV. Arthamas Graha
-                    </p>
-                  </div>
-                )}
-
-                <div className="mt-3 flex items-center justify-between text-xs text-slate-500 px-1">
-                  <span>G Residence · Desain & Konstruksi 2 Lantai</span>
-                  <span>Banyumas & Jawa Tengah</span>
-                </div>
-              </div>
-            </div>
+    <section id="beranda" aria-labelledby="hero-title" className="mx-auto w-[97.4%] max-w-[116rem] py-3 sm:py-5">
+      <div className="grid overflow-hidden rounded-[clamp(1rem,1.6vw,2rem)] bg-[#b2eae6] text-[#203638] min-[781px]:min-h-[clamp(28rem,35vw,42rem)] min-[781px]:grid-cols-2">
+        <div className="self-center p-[clamp(1.35rem,5.5vw,7rem)]">
+          <h1 id="hero-title" className="max-w-[15ch] font-[Georgia,serif] text-[clamp(2.4rem,3.65vw,4.25rem)] font-normal leading-[1.06] tracking-[-.035em]">
+            Bangun dan renovasi rumah Anda
+          </h1>
+          <p className="my-6 max-w-[42ch] text-[clamp(1rem,1.25vw,1.35rem)] leading-relaxed">
+            Sejak 2018, CV Arthamas Graha melayani pembangunan rumah, renovasi, desain arsitektur, dan perizinan PBG/SLF dengan prinsip syariah di Jawa Tengah.
+          </p>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold">
+            <a href={COMPANY_INFO.whatsappUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center rounded-full bg-[#203638] px-5 text-white hover:bg-[#304f50]">
+              Konsultasi proyek
+            </a>
+            <a href="#portofolio" className="inline-flex min-h-12 items-center gap-2 underline underline-offset-4">
+              Lihat portofolio <ArrowRight size={16} aria-hidden="true" />
+            </a>
           </div>
+          <p className="mt-6 text-sm">Lebih dari 50 unit dalam proyek dan perizinan PBG.</p>
         </div>
+        <figure className="relative min-w-0">
+          <img src="/assets/pdf/img_97_1280x720.jpg" alt="Tampak luar desain kos dua lantai G Residence." width="1280" height="720" fetchPriority="high" className="aspect-[2/1] w-full object-cover min-[781px]:absolute min-[781px]:inset-0 min-[781px]:h-full" />
+          <figcaption className="absolute bottom-3 left-3 max-w-[calc(100%_-_1.5rem)] rounded-sm bg-white px-3 py-2 text-xs text-[#203638]">
+            G Residence · Desain kos dua lantai
+          </figcaption>
+        </figure>
       </div>
     </section>
   );
-};
+}
